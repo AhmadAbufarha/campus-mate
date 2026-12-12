@@ -68,5 +68,5 @@ Nobody pushes directly to `main` or `dev`. Every change goes through a pull requ
 Add yourself in your first pull request.
 
 | Name | Track | GitHub |
-|---|---|---|
+| Ahmad Abu Farha | AI & ML | @AhmadAbufarha |
 | | | |
