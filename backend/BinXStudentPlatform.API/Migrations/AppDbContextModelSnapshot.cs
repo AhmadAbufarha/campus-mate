@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261213053553_AddCoursesGroupsEvents";
+    public override string LastMigrationId => "20261215051849_SeedUniversities";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -180,6 +180,33 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.HasKey("UniversityId");
 
                 b.ToTable("Universities");
+
+                b.HasData(
+                    new
+                    {
+                        UniversityId = 1,
+                        Name = "Al-Quds University"
+                    },
+                    new
+                    {
+                        UniversityId = 2,
+                        Name = "Birzeit University"
+                    },
+                    new
+                    {
+                        UniversityId = 3,
+                        Name = "An-Najah National University"
+                    },
+                    new
+                    {
+                        UniversityId = 4,
+                        Name = "Arab American University"
+                    },
+                    new
+                    {
+                        UniversityId = 5,
+                        Name = "Palestine Technical University – Kadoorie"
+                    });
             });
 
         modelBuilder.Entity("BinXStudentPlatform.API.Models.User", b =>
