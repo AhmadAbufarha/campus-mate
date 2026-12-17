@@ -1,0 +1,11 @@
+@BinXStudentPlatform.API_HostAddress = http://localhost:5233
+
+GET {{BinXStudentPlatform.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{BinXStudentPlatform.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
