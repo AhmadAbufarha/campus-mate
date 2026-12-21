@@ -69,4 +69,5 @@ Add yourself in your first pull request.
 
 | Name | Track | GitHub |
 |---|---|---|
+| Ahmad Abu Farha | AI & ML | @AhmadAbufarha |
 | | | |

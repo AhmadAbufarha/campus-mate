@@ -36,5 +36,16 @@ public class AppDbContext : DbContext
 
         modelBuilder.Entity<GroupMember>()
             .HasKey(gm => new { gm.GroupId, gm.UserId });
+<<<<<<< HEAD
+=======
+
+        modelBuilder.Entity<University>().HasData(
+            new University { UniversityId = 1, Name = "Al-Quds University" },
+            new University { UniversityId = 2, Name = "Birzeit University" },
+            new University { UniversityId = 3, Name = "An-Najah National University" },
+            new University { UniversityId = 4, Name = "Arab American University" },
+            new University { UniversityId = 5, Name = "Palestine Technical University – Kadoorie" }
+        );
+>>>>>>> origin/dev
     }
 }
