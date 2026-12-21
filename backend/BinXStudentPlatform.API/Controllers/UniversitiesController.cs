@@ -23,8 +23,6 @@ public class UniversitiesController : ControllerBase
 
         return Ok(new ApiResponse<List<UniversityDto>> { Data = universities });
     }
-<<<<<<< HEAD
-=======
     [HttpGet("{uniId:int}/courses")]
     public async Task<ActionResult<ApiResponse<List<CourseDto>>>> GetCourses(int uniId)
     {
@@ -55,5 +53,4 @@ public class UniversitiesController : ControllerBase
 
         return Ok(new ApiResponse<List<EventDto>> { Data = events });
     }
->>>>>>> feature/backend-universities-endpoint
 }
