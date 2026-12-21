@@ -37,7 +37,10 @@ public class AppDbContext : DbContext
         modelBuilder.Entity<GroupMember>()
             .HasKey(gm => new { gm.GroupId, gm.UserId });
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> feature/backend-universities-endpoint
 
         modelBuilder.Entity<University>().HasData(
             new University { UniversityId = 1, Name = "Al-Quds University" },
@@ -46,6 +49,9 @@ public class AppDbContext : DbContext
             new University { UniversityId = 4, Name = "Arab American University" },
             new University { UniversityId = 5, Name = "Palestine Technical University – Kadoorie" }
         );
+<<<<<<< HEAD
 >>>>>>> origin/dev
+=======
+>>>>>>> feature/backend-universities-endpoint
     }
 }

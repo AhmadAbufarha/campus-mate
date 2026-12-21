@@ -17,10 +17,14 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
 <<<<<<< HEAD
+<<<<<<< HEAD
     public override string LastMigrationId => "20261213053553_AddCoursesGroupsEvents";
 =======
     public override string LastMigrationId => "20261215051849_SeedUniversities";
 >>>>>>> origin/dev
+=======
+    public override string LastMigrationId => "20261215051849_SeedUniversities";
+>>>>>>> feature/backend-universities-endpoint
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -185,7 +189,10 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.ToTable("Universities");
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> feature/backend-universities-endpoint
 
                 b.HasData(
                     new
@@ -213,7 +220,10 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                         UniversityId = 5,
                         Name = "Palestine Technical University – Kadoorie"
                     });
+<<<<<<< HEAD
 >>>>>>> origin/dev
+=======
+>>>>>>> feature/backend-universities-endpoint
             });
 
         modelBuilder.Entity("BinXStudentPlatform.API.Models.User", b =>
