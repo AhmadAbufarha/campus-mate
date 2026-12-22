@@ -23,6 +23,7 @@ public class UniversitiesController : ControllerBase
 
         return Ok(new ApiResponse<List<UniversityDto>> { Data = universities });
     }
+
     [HttpGet("{uniId:int}/courses")]
     public async Task<ActionResult<ApiResponse<List<CourseDto>>>> GetCourses(int uniId)
     {
@@ -38,6 +39,7 @@ public class UniversitiesController : ControllerBase
 
         return Ok(new ApiResponse<List<CourseDto>> { Data = courses });
     }
+
     [HttpGet("{uniId:int}/events")]
     public async Task<ActionResult<ApiResponse<List<EventDto>>>> GetEvents(int uniId)
     {
@@ -48,7 +50,7 @@ public class UniversitiesController : ControllerBase
         var events = await _db.Events
             .Where(e => e.UniversityId == uniId)
             .OrderBy(e => e.EventDate)
-            .Select(e => new EventDto(e.EventId, e.Title, e.EventDate))
+            .Select(e => new EventDto(e.EventId, e.Title, e.EventDate, e.Location))
             .ToListAsync();
 
         return Ok(new ApiResponse<List<EventDto>> { Data = events });

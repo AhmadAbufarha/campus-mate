@@ -92,6 +92,18 @@ public class AuthController : ControllerBase
             role = User.FindFirst(ClaimTypes.Role)?.Value
         });
     }
+
+    [HttpGet("admin-check")]
+    [Authorize(Roles = "Admin")]
+    public IActionResult AdminCheck()
+    {
+        return Ok(new
+        {
+            message = "You are an Admin!",
+            email = User.FindFirst(ClaimTypes.Email)?.Value,
+            role = User.FindFirst(ClaimTypes.Role)?.Value
+        });
+    }
 }
 
 public record RegisterDto(string FullName, string Email, string Password, int UniversityId);
