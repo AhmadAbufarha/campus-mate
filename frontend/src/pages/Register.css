@@ -1,6 +1,4 @@
-/* ==============================
-   Main Layout
-============================== */
+
 
 * {
   box-sizing: border-box;
@@ -26,9 +24,6 @@
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
 }
 
-/* ==============================
-   Left Section
-============================== */
 
 .auth-info {
   background: linear-gradient(145deg, #254653, #315d68);
@@ -139,9 +134,7 @@
   margin: 0;
 }
 
-/* ==============================
-   Right Section
-============================== */
+
 
 .auth-form-section {
   display: flex;
@@ -160,9 +153,7 @@
   max-width: 440px;
 }
 
-/* ==============================
-   Brand
-============================== */
+
 
 .brand-logo {
   display: flex;
@@ -197,9 +188,6 @@
   margin-bottom: 22px;
 }
 
-/* ==============================
-   Form Fields
-============================== */
 
 .register-form form > label,
 .form-row label {
@@ -268,9 +256,7 @@
   gap: 7px;
 }
 
-/* ==============================
-   Register Button
-============================== */
+
 
 .register-btn {
   width: 100%;
@@ -295,9 +281,7 @@
   background: #218777;
 }
 
-/* ==============================
-   Login Link
-============================== */
+
 
 .login-link {
   text-align: center;
@@ -313,9 +297,7 @@
   font-weight: bold;
 }
 
-/* ==============================
-   Responsive
-============================== */
+
 
 @media (max-width: 850px) {
 
