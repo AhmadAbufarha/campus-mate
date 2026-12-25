@@ -1,7 +1,5 @@
 
-/* ==============================
-   Global
-============================== */
+
 
 * {
   box-sizing: border-box;
@@ -14,9 +12,7 @@ body {
   background: #f2f5f4;
 }
 
-/* ==============================
-   Main Layout
-============================== */
+
 
 .login-page {
   min-height: calc(100vh - 40px);
@@ -35,9 +31,6 @@ body {
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
 }
 
-/* ==============================
-   Left Section
-============================== */
 
 .welcome-section {
   background: linear-gradient(145deg, #254653, #315d68);
@@ -163,9 +156,6 @@ body {
   color: #c5d8d9;
 }
 
-/* ==============================
-   Right Section
-============================== */
 
 .form-section {
   display: flex;
@@ -183,9 +173,7 @@ body {
   max-width: 410px;
 }
 
-/* ==============================
-   Brand
-============================== */
+
 
 .brand {
   text-align: center;
@@ -237,9 +225,7 @@ body {
   line-height: 2;
 }
 
-/* ==============================
-   Inputs
-============================== */
+
 
 .input-group {
   margin-bottom: 22px;
@@ -311,9 +297,7 @@ body {
   cursor: pointer;
 }
 
-/* ==============================
-   Form Options
-============================== */
+
 
 .form-options {
   display: flex;
@@ -345,9 +329,7 @@ body {
   text-decoration: none;
 }
 
-/* ==============================
-   Login Button
-============================== */
+
 
 .login-button {
   width: 100%;
@@ -371,9 +353,7 @@ body {
   box-shadow: 0 5px 15px rgba(41, 157, 145, 0.2);
 }
 
-/* ==============================
-   Register Link
-============================== */
+
 
 .register-link {
   text-align: center;
@@ -400,9 +380,7 @@ body {
   color: #bdc8c5;
 }
 
-/* ==============================
-   Responsive
-============================== */
+
 
 @media (max-width: 850px) {
 
