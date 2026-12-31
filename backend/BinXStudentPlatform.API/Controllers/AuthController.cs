@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 using BinXStudentPlatform.API.Data;
 using BinXStudentPlatform.API.Models;
 using BinXStudentPlatform.API.Services;
+using System.ComponentModel.DataAnnotations;
 
 namespace BinXStudentPlatform.API.Controllers;
 
@@ -106,6 +107,8 @@ public class AuthController : ControllerBase
     }
 }
 
-public record RegisterDto(string FullName, string Email, string Password, int UniversityId);
+public record RegisterDto(string FullName, string Email, 
+[MinLength(8, ErrorMessage = "Password must be at least 8 characters.")]
+string Password, int UniversityId);
 
 public record LoginDto(string Email, string Password);
