@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 using BinXStudentPlatform.API.Data;
 using BinXStudentPlatform.API.Models;
 using BinXStudentPlatform.API.Services;
+using System.ComponentModel.DataAnnotations;
 
 namespace BinXStudentPlatform.API.Controllers;
 
@@ -35,12 +36,31 @@ public class AuthController : ControllerBase
         if (await _db.Users.AnyAsync(u => u.Email == email))
             return Conflict(new { message = "Email already registered." });
 
-        var user = new User
-        {
-            FullName = dto.FullName,
-            Email = email,
-            UniversityId = dto.UniversityId
-        };
+       UserRole role;
+
+if (email.EndsWith("@student"))
+{
+    role = UserRole.Student;
+}
+else if (email.EndsWith("@teacher"))
+{
+    role = UserRole.Teacher;
+}
+else
+{
+    return BadRequest(new
+    {
+        message = "Email must end with @student or @teacher."
+    });
+}
+
+var user = new User
+{
+    FullName = dto.FullName,
+    Email = email,
+    UniversityId = dto.UniversityId,
+    Role = role
+};
 
         user.PasswordHash = _hasher.HashPassword(user, dto.Password);
 
@@ -106,6 +126,8 @@ public class AuthController : ControllerBase
     }
 }
 
-public record RegisterDto(string FullName, string Email, string Password, int UniversityId);
+public record RegisterDto(string FullName, string Email, 
+[MinLength(8, ErrorMessage = "Password must be at least 8 characters.")]
+string Password, int UniversityId);
 
 public record LoginDto(string Email, string Password);

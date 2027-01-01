@@ -6,6 +6,10 @@ public class StudyGroup
     public string Name { get; set; } = string.Empty;
     public string Description { get; set; } = string.Empty;
 
+    public string WhatsAppLink { get; set; } = string.Empty;
+
+    public StudyGroupStatus Status { get; set; } = StudyGroupStatus.Approved;
+
     public int CreatorId { get; set; }
     public User Creator { get; set; } = null!;
 
