@@ -6,6 +6,7 @@ public class Summary
     public string Title { get; set; } = string.Empty;
     public string FileUrl { get; set; } = string.Empty;
     public DateTime UploadDate { get; set; }
+    public SummaryStatus Status { get; set; } = SummaryStatus.Approved;
 
     public int UserId { get; set; }
     public User User { get; set; } = null!;

@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261222093151_AddLocationToEvents";
+    public override string LastMigrationId => "20270101145602_AddStudyGroupStatusAndWhatsAppLink";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -126,6 +126,13 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .IsRequired()
                     .HasColumnType("text");
 
+                b.Property<int>("Status")
+                    .HasColumnType("integer");
+
+                b.Property<string>("WhatsAppLink")
+                    .IsRequired()
+                    .HasColumnType("text");
+
                 b.HasKey("GroupId");
 
                 b.HasIndex("CourseId");
@@ -149,6 +156,9 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<string>("FileUrl")
                     .IsRequired()
                     .HasColumnType("text");
+
+                b.Property<int>("Status")
+                    .HasColumnType("integer");
 
                 b.Property<string>("Title")
                     .IsRequired()
